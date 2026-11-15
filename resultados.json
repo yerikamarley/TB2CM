@@ -1,0 +1,18 @@
+{
+  "ventanas_prueba": 252,
+  "red": {
+    "tn": 223,
+    "fp": 8,
+    "fn": 10,
+    "tp": 11
+  },
+  "persistencia": {
+    "tn": 216,
+    "fp": 15,
+    "fn": 4,
+    "tp": 17
+  },
+  "precision_promedio": 0.6004,
+  "perfiles_anticipados": 0,
+  "perfiles_elegibles": 4
+}
