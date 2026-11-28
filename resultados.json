@@ -1,18 +1,18 @@
 {
-  "ventanas_prueba": 252,
+  "ventanas_prueba": 1008,
   "red": {
-    "tn": 223,
-    "fp": 8,
-    "fn": 10,
-    "tp": 11
+    "tn": 913,
+    "fp": 25,
+    "fn": 39,
+    "tp": 31
   },
   "persistencia": {
-    "tn": 216,
-    "fp": 15,
-    "fn": 4,
-    "tp": 17
+    "tn": 868,
+    "fp": 70,
+    "fn": 15,
+    "tp": 55
   },
-  "precision_promedio": 0.6004,
-  "perfiles_anticipados": 0,
-  "perfiles_elegibles": 4
+  "precision_promedio": 0.5283,
+  "perfiles_anticipados": 2,
+  "perfiles_elegibles": 15
 }

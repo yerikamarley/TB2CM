@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ciclo y ánimo | Ingeniería bioinspirada</title>
+<title>TBCM | Laboratorio bioinspirado</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -154,10 +154,115 @@ footer{padding:.4rem .4rem 0;color:var(--muted);font-size:.83rem;max-width:80ch}
 @media(max-width:900px){.hero-inner{grid-template-columns:minmax(0,1fr) minmax(12rem,15rem)}.cards{grid-template-columns:1fr}}
 @media(max-width:640px){.hero-inner{grid-template-columns:1fr;gap:2rem}.hero-rings{right:-14rem;opacity:.6}.brain-hero{width:100%;max-width:15rem;margin-inline:auto}.filters{grid-template-columns:1fr}.panel{border-radius:1.1rem;padding:1.1rem}.timeline-head>div{flex-basis:100%}.day-value{font-size:1rem}.check{width:100%}.chart-head{align-items:flex-start}.hero .eyebrow{font-size:.75rem;gap:.5rem}.hero .eyebrow::before{flex:0 0 1.4rem;width:1.4rem}}
 @media(prefers-reduced-motion:reduce){#brain-fill,.brain-hero .brain-tile,.step,.check,select{transition:none}}
+
+
+.assoc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.assoc-layout{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:1rem;margin-top:1.1rem}
+.assoc-card{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem;min-width:0}
+.assoc-card h3{margin-bottom:.5rem;color:var(--deep)}
+.assoc-select{max-width:100%;margin:.4rem 0 1rem}
+.assoc-svg{width:100%;height:190px;display:block}
+.assoc-metric{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;color:var(--violet)}
+.assoc-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:.5rem}
+.assoc-stats>div{background:#f5f0fc;border-radius:.8rem;padding:.65rem}
+.assoc-slider{width:100%;accent-color:var(--violet)}
+.assoc-tip{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+#assoc-curve{width:100%;height:190px;display:block}
+.assoc-empty{padding:1rem;background:#f5f0fc;border-radius:.8rem}
+@media(max-width:760px){.assoc-layout{grid-template-columns:1fr}}
+
+
+:root{--page:#f2effa;--mist:#fbfaff;--ink:#241b42;--muted:#675d7f;--line:#e4dff1;--violet:#6448a6}
+body{background:radial-gradient(70rem 50rem at 90% -15%,#ded3fa 0%,transparent 58%),linear-gradient(175deg,#f4f0fc 0%,#efebf8 100%)}
+.hero{background:radial-gradient(circle at 90% 15%,#d2c3f8 0,transparent 38%),linear-gradient(120deg,#f1eafd,#d8c9f4);border-bottom-color:#d6c8ee}
+.hero-inner{padding-block:clamp(2.3rem,5vw,3.8rem)}
+.hero .eyebrow{font-size:.79rem;letter-spacing:.11em;text-transform:uppercase}
+.hero-second{display:block;color:#60449a;font-weight:500}
+.hero-text{font-size:1.06rem;line-height:1.76;max-width:53ch}
+.hero-actions{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-cta{display:inline-flex;align-items:center;justify-content:space-between;gap:1.5rem;background:#38275f;color:white;text-decoration:none;padding:.8rem 1.15rem;border-radius:.9rem;font-weight:600;min-height:48px;box-shadow:0 10px 20px -14px #34285a}
+.hero-cta:hover{background:#513987}
+.hero-link{font-size:.92rem;font-weight:600;text-decoration:none;border-bottom:1px solid #9883c2}
+.context-badge{margin-top:1.5rem}
+main{gap:1.25rem}
+.panel{background:rgba(255,255,255,.86);border:1px solid rgba(221,212,240,.95);border-radius:1.35rem;box-shadow:0 12px 36px -27px rgba(64,36,113,.32)}
+.panel:target{scroll-margin-top:1rem}
+.quick-start{border:1px solid #ddd3f1;background:rgba(255,255,255,.9);border-radius:1.35rem;padding:1.25rem 1.4rem;display:grid;grid-template-columns:minmax(165px,.85fr) minmax(0,2.8fr);gap:1.4rem;align-items:center;box-shadow:0 18px 38px -30px rgba(64,36,113,.4)}
+.quick-intro .eyebrow{color:var(--violet);font-size:.7rem;letter-spacing:.12em;margin-bottom:.3rem}
+.quick-intro h2{font-size:1.2rem}
+.quick-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.quick-case{display:flex;align-items:center;gap:.65rem;text-align:left;border:1px solid #e5ddf2;border-radius:.85rem;padding:.8rem;background:#faf8ff;color:var(--ink);min-width:0;transition:transform .18s,background .18s,border-color .18s}
+.quick-case:hover{transform:translateY(-2px);background:#f2eafd;border-color:#b7a4de}
+.quick-case span:nth-child(2){min-width:0;flex:1}
+.quick-case strong{display:block;font-size:.81rem;line-height:1.3}
+.quick-case small{display:block;color:var(--muted);font-size:.68rem;line-height:1.4;margin-top:.25rem}
+.quick-icon{width:2rem;height:2rem;display:grid;place-items:center;flex:0 0 2rem;border-radius:.66rem;font-size:1.15rem;font-weight:700}
+.quick-low{background:#fae0e9;color:#9c4d75}.quick-high{background:#f9ead8;color:#a15f25}.quick-steady{background:#dff2ea;color:#397b63}
+.quick-arrow{color:#7359a5;font-weight:700;font-size:.9rem}
+.filters{margin-top:1rem}
+.filters label{font-size:.81rem}
+select{border-color:#ddd3ec;box-shadow:0 1px 0 rgba(25,18,49,.03)}
+.timeline-helper{display:flex;justify-content:space-between;gap:.7rem;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.timeline-helper span:first-child{color:#6946a0;font-weight:600}
+.low-days{margin-top:1.2rem}
+.low-days h3{color:#433066}
+.cards .panel{min-height:300px}
+.forecast{background:radial-gradient(36rem 20rem at 100% 0,#695099 0,transparent 69%),linear-gradient(140deg,#382858,#251d43);box-shadow:0 20px 40px -24px #321f65}
+.forecast-eyebrow{font-size:.72rem;color:#d8c8f2;letter-spacing:.1em;font-weight:700;margin-bottom:.8rem}
+.forecast .status{font-size:clamp(1.2rem,2.2vw,1.55rem);line-height:1.42}
+.signals dd{font-variant-numeric:tabular-nums}
+.chart-unit{background:#f0e9fa;padding:.38rem .7rem;border-radius:2rem;color:#64527f;font-size:.77rem}
+#trace{height:255px}
+.legend{margin-top:1rem}
+.assoc-card{background:#fcfbff;border:1px solid #e5dcf3}
+.assoc-metric{font-variant-numeric:tabular-nums}
+.assoc-empty{background:#f1ebf8;color:#6b5787}
+footer{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;max-width:100%;justify-content:space-between;border-top:1px solid #d9d0ee;padding-top:1.1rem}
+footer strong{color:#44326f}
+@media(max-width:1000px){.quick-start{grid-template-columns:1fr}.quick-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.quick-options{grid-template-columns:1fr}.quick-case small{font-size:.74rem}.hero-cta{width:100%}.hero-actions{align-items:stretch}.quick-start{padding:1rem}}
+@media(prefers-reduced-motion:reduce){.quick-case{transition:none}}
+
+
+/* TBCM · laboratorio interactivo */
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+.topnav{position:sticky;top:0;z-index:30;background:rgba(248,245,254,.91);border-bottom:1px solid #ded4ee;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.topnav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:62px}
+.topnav-brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:#342453;font-weight:800;letter-spacing:.09em}
+.brand-mark{display:grid;place-items:center;width:31px;height:31px;border-radius:10px;background:#4e367d;color:#fff;font-weight:700}
+.navlinks{display:flex;align-items:center;gap:.3rem;overflow-x:auto;scrollbar-width:none}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{white-space:nowrap;padding:.52rem .78rem;border-radius:2rem;text-decoration:none;font-size:.79rem;color:#66567c;font-weight:600;transition:background .16s,color .16s}
+.navlinks a:hover,.navlinks a:focus-visible{background:#e8def8;color:#38265f}
+.navlinks a[aria-current=location]{background:#493473;color:#fff}
+.hero{isolation:isolate}.hero-inner{padding-block:clamp(2rem,5vw,3.4rem)}
+.hero:before{content:'';position:absolute;right:18%;top:10%;width:10rem;height:10rem;border-radius:50%;background:rgba(255,255,255,.24);filter:blur(36px);pointer-events:none}
+.panel{transition:box-shadow .24s ease,border-color .24s ease}
+.panel:hover{border-color:#d7c8f1;box-shadow:0 18px 42px -27px rgba(70,43,127,.36)}
+.panel:target,.timeline:target{scroll-margin-top:85px}
+.timeline-tools{display:flex;gap:.55rem;align-items:center;justify-content:flex-start;flex-wrap:wrap;margin:1rem 0 .1rem}
+.soft-btn{border:1px solid #d3c3ec;background:#f4effc;color:#48316e;font-weight:650;border-radius:12px;min-height:40px;padding:.48rem .85rem;transition:transform .15s,background .15s}
+.soft-btn:hover{background:#e9dcf9;transform:translateY(-1px)}
+.soft-btn[aria-pressed=true]{background:#45306f;color:white;border-color:#45306f}
+.soft-btn:disabled{opacity:.45}
+.chart-controls{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:1.05rem;justify-content:space-between}
+.chart-controls label{font-size:.83rem;color:#64537d;font-weight:700}
+.chart-controls select{width:auto;min-width:180px;margin:0;min-height:39px}
+.chart-shell{position:relative;border-radius:1rem;background:linear-gradient(180deg,#fff 0,#faf8fe 100%);padding:.55rem .3rem 0;border:1px solid #eee7f7}
+#trace{cursor:crosshair;touch-action:pan-y}
+.chart-tip{position:absolute;top:.75rem;left:1rem;z-index:3;pointer-events:none;min-width:145px;padding:.65rem .8rem;border:1px solid #dfd3f2;border-radius:.85rem;background:rgba(255,255,255,.97);box-shadow:0 14px 32px -22px #4a2e78;font-size:.78rem;color:#48336a;line-height:1.6}
+.chart-tip strong{display:block;color:#2e214b;font-size:.83rem}
+.chart-note{font-size:.78rem;color:#75678a;margin:.5rem 0 0}
+.section-note{font-size:.81rem;color:#6a5684}
+.metric-pill{display:inline-flex;align-items:center;gap:.4rem;background:#eee7f8;border:1px solid #e0d5f0;color:#5a437c;border-radius:3rem;padding:.22rem .7rem;font-size:.75rem;font-weight:700}
+.assoc-card{box-shadow:0 12px 25px -25px #412668}
+.range-row input{cursor:pointer}
+@media(max-width:740px){.topnav-inner{min-height:59px}.navlinks a{padding:.42rem .58rem;font-size:.75rem}.chart-controls{align-items:stretch}.chart-controls label{width:100%}.chart-controls select{width:100%}.topnav-brand{font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.soft-btn,.panel,.navlinks a{transition:none}}
 </style>
 </head>
 <body>
-<header class="hero">
+<header class="hero" id="inicio">
   <svg class="hero-rings" viewBox="0 0 400 400" fill="none" aria-hidden="true">
     <g stroke="#5b4a8a" stroke-opacity=".28" stroke-width="1">
       <circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="70"/>
@@ -169,9 +274,10 @@ footer{padding:.4rem .4rem 0;color:var(--muted);font-size:.83rem;max-width:80ch}
   <div class="wrap hero-inner">
     <div>
       <p class="eyebrow">Ingeniería bioinspirada · Casos de muestra</p>
-      <h1>Ciclo menstrual y estado de ánimo</h1>
-      <p class="hero-text">Explora casos de muestra de seguimiento del trastorno bipolar, con registros diarios de ánimo, interés, energía, sueño y ciclo menstrual. La red neuronal utiliza estos datos como entrada para estimar el ánimo de los próximos tres días.</p>
-      <p class="context-badge"><strong>60 casos de muestra</strong> Registros organizados para el aprendizaje y análisis de patrones.</p>
+      <h1>TBCM <span class="hero-second">Laboratorio bioinspirado</span></h1>
+      <p class="hero-text">Explora cómo una red neuronal estima cambios del ánimo y cómo un agente aprende asociaciones a partir de registros simulados de mujeres con trastorno bipolar.</p>
+      <div class="hero-actions"><a class="hero-cta" href="#explorar">Explorar casos <span aria-hidden="true">↗</span></a><a class="hero-link" href="#aprendizaje-asociativo">Ver cómo aprende</a></div>
+      <p class="context-badge"><strong id="total-casos">240 perfiles ficticios</strong> Registros sintéticos para estudiar predicción y aprendizaje asociativo.</p>
     </div>
     <figure class="brain-hero">
       <div class="brain-tile" id="brain-tile"><svg class="brain" viewBox="0 0 160 115" role="img" aria-label="Cerebro esquemático. Su color representa el estado de ánimo registrado en el caso de muestra." >
@@ -189,10 +295,22 @@ footer{padding:.4rem .4rem 0;color:var(--muted);font-size:.83rem;max-width:80ch}
     </figure>
   </div>
 </header>
+<nav class="topnav" aria-label="Secciones del laboratorio"><div class="wrap topnav-inner">
+<a class="topnav-brand" href="#inicio"><span class="brand-mark">T</span>TBCM</a>
+<div class="navlinks"><a href="#explorar">Explorar</a><a href="#seguimiento">Seguimiento</a><a href="#prediccion">Predicción</a><a href="#aprendizaje-asociativo">Aprendizaje</a></div>
+</div></nav>
 <main class="wrap">
-  <section class="panel" aria-labelledby="choose-title">
-    <p class="eyebrow section-label">1 · Explora los datos</p>
-    <h2 id="choose-title">Selecciona un caso</h2>
+  <section class="quick-start" aria-label="Exploración guiada">
+    <div class="quick-intro"><p class="eyebrow">EMPIEZA AQUÍ</p><h2>Tres formas de explorar</h2></div>
+    <div class="quick-options">
+      <button type="button" class="quick-case" data-example="low"><span class="quick-icon quick-low">↓</span><span><strong>Descenso del ánimo</strong><small>Observa un cambio sostenido</small></span><span class="quick-arrow">↗</span></button>
+      <button type="button" class="quick-case" data-example="activation"><span class="quick-icon quick-high">↗</span><span><strong>Activación elevada</strong><small>Explora otra trayectoria</small></span><span class="quick-arrow">↗</span></button>
+      <button type="button" class="quick-case" data-example="steady"><span class="quick-icon quick-steady">≈</span><span><strong>Ánimo estable</strong><small>Compara un mes sin descensos</small></span><span class="quick-arrow">↗</span></button>
+    </div>
+  </section>
+  <section class="panel" id="explorar" aria-labelledby="choose-title">
+    <p class="eyebrow section-label">01 / PERFIL</p>
+    <h2 id="choose-title">Personaliza la simulación</h2>
     <div class="filters">
       <label>Ciclo menstrual<select id="cycle"><option value="regular">Regular</option><option value="irregular">Irregular</option></select></label>
       <label>Tratamiento bipolar<select id="treatment"><option value="con_tratamiento">Con tratamiento</option><option value="sin_tratamiento">Sin tratamiento</option></select></label>
@@ -204,10 +322,11 @@ footer{padding:.4rem .4rem 0;color:var(--muted);font-size:.83rem;max-width:80ch}
     <p id="context" class="context"></p>
   </section>
 
-  <section class="panel timeline" aria-labelledby="timeline-title">
-    <div class="timeline-head"><div><p class="eyebrow section-label">2 · Recorre el mes</p><h2 id="timeline-title">Elige el día de seguimiento</h2></div><output class="day-value" id="day-text" for="day"></output></div>
+  <section class="panel timeline" id="seguimiento" aria-labelledby="timeline-title">
+    <div class="timeline-head"><div><p class="eyebrow section-label">02 / TIEMPO</p><h2 id="timeline-title">Recorre los 30 días</h2></div><output class="day-value" id="day-text" for="day"></output></div>
     <div class="range-row"><button id="previous" type="button" class="step" aria-label="Día anterior">−</button><input id="day" type="range" min="1" max="30" value="20" aria-label="Día del seguimiento"><button id="next" type="button" class="step" aria-label="Día siguiente">+</button></div>
-    <p class="sub">Al mover el día, verás el registro observado y el pronóstico que habría emitido la red en ese momento.</p>
+    <div class="timeline-helper"><span id="day-phase">Registro diario</span><span>Desliza para explorar el mes</span></div>
+    <div class="timeline-tools"><button id="play-month" class="soft-btn" type="button" aria-pressed="false">▶ Reproducir mes</button><button id="restart-month" class="soft-btn" type="button">↺ Volver al día 1</button><span class="metric-pill">30 días · historia sintética</span></div>
     <div class="low-days">
       <h3>Períodos de ánimo bajo</h3>
       <p id="low-description" class="sub"></p>
@@ -217,13 +336,13 @@ footer{padding:.4rem .4rem 0;color:var(--muted);font-size:.83rem;max-width:80ch}
       <div id="activation-periods" class="periods" role="group" aria-label="Ir al inicio de la activación elevada"></div>
       <p id="period-context" class="sub period-context" hidden></p>
       <details><summary>¿Por qué aparecen en esas fechas?</summary>
-        <p class="sub">Los casos de muestra incluyen descensos del ánimo en distintos momentos del mes. Esta vista permite explorar su relación temporal con el sangrado e incluye los días que aún no has recorrido.</p>
+        <p class="sub">Los descensos fueron incorporados a historias ficticias; su coincidencia con el sangrado no demuestra causalidad.</p>
       </details>
     </div>
   </section>
-  <div class="cards">
+  <div class="cards" id="prediccion">
     <section class="panel" aria-labelledby="today-title">
-      <p class="eyebrow section-label">Datos de entrada</p><h2 id="today-title">Registro del día</h2>
+      <p class="eyebrow section-label">03 / OBSERVADO</p><h2 id="today-title">Estado del día</h2>
       <div class="today-content">
 
         <div><p id="state" class="status"></p><p id="menstrual" class="sub"></p></div>
@@ -240,33 +359,65 @@ footer{padding:.4rem .4rem 0;color:var(--muted);font-size:.83rem;max-width:80ch}
       </dl>
     </section>
     <section class="panel forecast" id="forecast" aria-labelledby="forecast-title">
-      <p class="eyebrow section-label">3 · Analiza la estimación</p><h2 id="forecast-title">Estimación para los próximos tres días</h2>
-      <div aria-live="polite" style="margin-top:1.1rem"><p id="prediction" class="status"></p><p id="prediction-detail" class="sub"></p></div>
+      <p class="eyebrow section-label">04 / MODELO PREDICTIVO</p><h2 id="forecast-title">¿Qué estima la red?</h2>
+      <div aria-live="polite" style="margin-top:1.1rem"><p class="forecast-eyebrow">PRÓXIMOS 3 DÍAS</p><p id="prediction" class="status"></p><p id="prediction-detail" class="sub"></p></div>
       <button class="check" id="compare" type="button" aria-pressed="false" aria-controls="outcome">Comparar con los registros siguientes</button>
       <p class="outcome" id="outcome" aria-live="polite" hidden></p>
     </section>
   </div>
   <section class="panel" aria-labelledby="chart-title">
-    <div class="chart-head"><h2 id="chart-title">Ánimo y activación a lo largo del mes</h2><span class="sub">Escalas de 0 a 10</span></div>
+    <div class="chart-head"><div><p class="eyebrow section-label">05 / EVOLUCIÓN</p><h2 id="chart-title">Un mes, diferentes cambios</h2></div><span class="chart-unit">Escalas de 0 a 10</span></div>
     <div class="legend"><span style="--swatch:#4a3a7a">Ánimo registrado</span><span class="dash" style="--swatch:#a0521e">Activación</span><span style="--swatch:#963a65">Días con ánimo bajo</span><span style="--swatch:#b4607a">Sangrado</span><span class="dash" style="--swatch:#8f7cc0">Umbral de ánimo bajo (5/10)</span><span id="future-legend" class="dash" hidden style="--swatch:#b0589a">Registros de los tres días siguientes</span></div>
-    <svg id="trace" role="img" aria-label="Gráfica del ánimo registrado en el caso de muestra"></svg>
+    <div class="chart-controls"><label for="extra-metric">Comparar el ánimo con otra señal</label><select id="extra-metric" aria-label="Señal adicional en la gráfica"><option value="none">Solo ánimo</option><option value="interest">Interés</option><option value="energy">Energía</option><option value="sleep">Sueño (horas)</option></select></div>
+    <div class="chart-shell"><svg id="trace" role="img" aria-label="Gráfica interactiva del ánimo registrado, selecciona un día para explorarlo"></svg><div id="chart-tip" class="chart-tip" hidden></div></div>
+    <p class="chart-note">Selecciona un punto en la curva para saltar a ese día. La parte no recorrida permanece oculta hasta avanzar o revelar los tres días siguientes.</p>
+  </section>
+  <section class="panel" id="aprendizaje-asociativo" aria-labelledby="assoc-title">
+    <div class="assoc-top">
+      <div>
+        <p class="eyebrow section-label">06 / APRENDIZAJE ASOCIATIVO</p>
+        <h2 id="assoc-title">Así aprende el agente</h2>
+        <p class="sub" style="margin-top:.5rem">Selecciona una señal y recorre las experiencias para observar cómo cambia la intensidad de su asociación con el ánimo bajo sostenido.</p>
+      </div>
+    </div>
+    <p id="assoc-empty" class="assoc-empty sub" hidden>El aprendizaje asociativo no está disponible en esta versión. Las demás funciones del simulador siguen operativas.</p>
+    <div id="assoc-ui" class="assoc-layout" hidden>
+      <div class="assoc-card">
+        <h3>Conexión explorada</h3>
+        <label for="assoc-select" class="sub">Conexión aprendida</label>
+        <select id="assoc-select" class="assoc-select" aria-label="Elegir señal asociativa"></select>
+        <svg id="assoc-network" class="assoc-svg" role="img" aria-label="Conexión entre la señal elegida y el ánimo bajo sostenido"></svg>
+        <div class="assoc-stats">
+          <div><span class="sub">Intensidad actual</span><p id="assoc-strength" class="assoc-metric">—</p></div>
+          <div><span class="sub">Experiencias con esta señal</span><p id="assoc-count" class="assoc-metric">—</p></div>
+        </div>
+      </div>
+      <div class="assoc-card">
+        <h3>Cómo cambia con la experiencia</h3>
+        
+        <svg id="assoc-curve" role="img" aria-label="Evolución de la intensidad de la asociación"></svg>
+        <input id="assoc-progress" class="assoc-slider" type="range" min="0" max="0" value="0" aria-label="Experiencia de aprendizaje">
+        <p id="assoc-experience" class="sub" aria-live="polite"></p>
+        <p class="assoc-tip">La intensidad es una estimación estadística suavizada, no una probabilidad clínica ni una prueba de causalidad. La red predictiva original no cambia sus pesos mientras navegas.</p>
+      </div>
+    </div>
   </section>
   <details class="panel">
-    <summary>Evaluación del modelo</summary>
-    <p class="sub">Comparación entre las estimaciones de la red neuronal y los registros disponibles en los casos de muestra.</p>
+    <summary>Resultados y metodología del experimento</summary>
+    <p class="sub">Resultados sobre datos sintéticos, con participantes reservadas para prueba.</p>
     <p class="sub">La activación elevada es un escenario ilustrativo de actividad, pensamientos acelerados e impulsividad. Una puntuación alta de ánimo por sí sola no indica manía. Esta serie es descriptiva y la red estima únicamente ánimo bajo sostenido.</p>
-    <p class="sub">La red analiza siete días de ánimo, interés, energía, sueño y registro menstrual. El pronóstico estima si el ánimo quedará por debajo de 5/10 los tres días siguientes.</p>
-    <p class="sub">Un ánimo inferior a 5/10 activa el aviso del día. Las señales de interés, energía y sueño comparan el registro actual con los días recientes para destacar cambios.</p>
-    <p class="sub">Edad, regularidad menstrual y tratamiento permiten explorar distintos patrones en los casos de muestra.</p>
+    <p class="sub">La red utiliza siete días de registros para estimar si el ánimo será inferior a 5/10 durante los tres siguientes.</p>
+    <p class="sub">El aviso del día se basa en el registro observado, independientemente del pronóstico.</p>
+
     <div class="table-wrap" id="results" role="region" aria-label="Resultados de la evaluación del modelo" tabindex="0"></div><p class="sub" id="early"></p>
   </details>
-  <footer>Referencia metodológica del registro diario: <a href="https://doi.org/10.1186/s12905-022-01678-1">Frey et al. (2022), MAC-PMSS</a>. Los casos de muestra se organizan para explorar patrones y el funcionamiento de la red neuronal.</footer>
+  <footer><strong>TBCM · Ingeniería bioinspirada</strong><span>Prototipo académico con datos sintéticos. No es una herramienta de diagnóstico.</span><span>Referencia: <a href="https://doi.org/10.1186/s12905-022-01678-1" target="_blank" rel="noopener noreferrer">Frey et al. (2022), MAC-PMSS</a></span></footer>
 </main>
 <script id="data" type="application/json">__SIMULATION_DATA__</script>
 <script>
 'use strict';
 const el = id => document.getElementById(id);
-const {daily, profiles, activation, metrics} = JSON.parse(el('data').textContent);
+const {daily, profiles, activation, metrics, associations = null} = JSON.parse(el('data').textContent);
 const cycle = el('cycle'), treatment = el('treatment'), age = el('age'), profile = el('profile');
 const story = el('story');
 const day = el('day'), chart = el('trace'), compare = el('compare');
@@ -276,6 +427,64 @@ let reveal = false;
 let request;
 const moodThreshold = 5;
 const changeThreshold = 1.5;
+const extraMetric = el('extra-metric');
+const chartTip = el('chart-tip');
+const playMonth = el('play-month');
+let monthTimer = null;
+function stopPlayback() {
+  if (monthTimer !== null) window.clearInterval(monthTimer);
+  monthTimer = null;
+  playMonth.setAttribute('aria-pressed','false');
+  playMonth.textContent = '▶ Reproducir mes';
+}
+function setDay(next, stop = true) {
+  if (stop) stopPlayback();
+  day.value = String(Math.max(1, Math.min(30, next)));
+  refresh();
+}
+playMonth.addEventListener('click', () => {
+  if (monthTimer !== null) { stopPlayback(); return; }
+  if (Number(day.value) >= 30) day.value = '1';
+  playMonth.setAttribute('aria-pressed','true');
+  playMonth.textContent = 'Ⅱ Pausar recorrido';
+  refresh();
+  monthTimer = window.setInterval(() => {
+    if (Number(day.value) >= 30) { stopPlayback(); return; }
+    setDay(Number(day.value) + 1, false);
+  }, 850);
+});
+el('restart-month').addEventListener('click', () => setDay(1));
+extraMetric.addEventListener('change', drawChart);
+function dayFromPointer(event) {
+  const rect = chart.getBoundingClientRect();
+  const svgWidth = chart.viewBox.baseVal.width || rect.width;
+  const px = (event.clientX - rect.left) * svgWidth / rect.width;
+  const result = 1 + (px - 31) * 29 / (svgWidth - 47);
+  return Math.min(30, Math.max(1, Math.round(result)));
+}
+chart.addEventListener('pointermove', event => {
+  if (!profile.value) return;
+  const dayNumber = dayFromPointer(event);
+  const maxVisible = reveal ? Math.min(Number(day.value)+3,30) : Number(day.value);
+  if (dayNumber > maxVisible) { chartTip.hidden = true; return; }
+  const row = daily[profile.value][dayNumber];
+  chartTip.replaceChildren();
+  const heading = document.createElement('strong');
+  heading.textContent = 'Día '+dayNumber;
+  const details = document.createElement('span');
+  details.textContent = 'Ánimo '+format.format(row[0])+'/10 · Energía '+format.format(row[2])+'/10';
+  chartTip.append(heading,details);
+  chartTip.hidden = false;
+  const bounds = chart.getBoundingClientRect();
+  const shell = chart.parentElement.getBoundingClientRect();
+  chartTip.style.left = Math.max(8,Math.min(event.clientX-shell.left-65,shell.width-180))+'px';
+});
+chart.addEventListener('pointerleave', () => {chartTip.hidden = true;});
+chart.addEventListener('click', event => {
+  const chosen = dayFromPointer(event);
+  const maxVisible = reveal ? Math.min(Number(day.value)+3,30) : Number(day.value);
+  if (chosen <= maxVisible) setDay(chosen);
+});
 const trackedSignals = [
   {id:'interest', name:'Interés', index:1, unit:' puntos'},
   {id:'energy', name:'Energía', index:2, unit:' puntos'},
@@ -418,6 +627,11 @@ function populateProfiles(preferred) {
     matches = profiles.filter(p => inGroup(p) && matchesStory(p));
     note.textContent = 'Se ampliaron las edades para encontrar un caso de muestra de este tipo en el grupo.';
   }
+  if (!matches.length) {
+    story.value = '';
+    matches = profiles.filter(p => inGroup(p));
+    note.textContent = 'No había casos de ese tipo; se muestran los disponibles.';
+  }
   profile.replaceChildren(...matches.map(p => new Option(p.id + ' · ' + p.edad + ' años', p.id)));
   if (matches.some(p => p.id === preferred)) profile.value = preferred;
   updatePeriods();
@@ -451,6 +665,14 @@ function drawChart() {
     if (rows[d][4]) content += line(x(d),155,x(d),166,'#b4607a',3);
   }
   content += line(x(cutoff),20,x(cutoff),166,'#8c82ad',1,'3 3') + plot(1,cutoff,'#4a3a7a');
+  const overlayIndex = {interest:1,energy:2,sleep:3}[extraMetric.value];
+  if (overlayIndex !== undefined) {
+    const extraPoints = Array.from({length:cutoff},(_,i) => {
+      const d = i+1;
+      return x(d)+','+y(Math.max(0,Math.min(10,rows[d][overlayIndex])));
+    }).join(' ');
+    content += `<polyline points="${extraPoints}" fill="none" stroke="#0e928c" stroke-width="2.5" stroke-dasharray="6 4" stroke-linejoin="round"/>`;
+  }
   for (let d=1; d<=cutoff; d++) {
     if (rows[d][0]<moodThreshold) content += `<circle cx="${x(d)}" cy="${y(rows[d][0])}" r="3.8" fill="#963a65"/>`;
   }
@@ -508,7 +730,8 @@ function render() {
   const lastThree = Object.values(rows).slice(Math.max(0,cutoff-3),cutoff);
   const sustained = lastThree.length === 3 && lastThree.every(row => row[0]<5);
   const available = cutoff >= 7 && cutoff <= 27;
-  el('day-text').textContent = 'Día ' + cutoff + ' de 30';
+  el('day-text').textContent = 'Día ' + cutoff + ' / 30';
+  el('day-phase').textContent = rows[cutoff][4] ? 'Día con sangrado registrado' : (rows[cutoff][0] < moodThreshold ? 'Día de ánimo bajo' : 'Día de seguimiento');
   day.setAttribute('aria-valuetext','Día ' + cutoff + ' de 30');
   el('previous').disabled = cutoff === 1;
   el('next').disabled = cutoff === 30;
@@ -581,17 +804,102 @@ el('results').innerHTML = '<table><thead><tr><th>Método</th><th>Alertas acertad
   results.map(([name,m]) => `<tr><th scope="row">${name}</th><td>${m.tp}</td><td>${m.fp}</td><td>${m.fn}</td></tr>`).join('') +
   '</tbody></table>';
 el('early').textContent = `En ${metrics.ventanas_prueba} ventanas de seguimiento evaluadas, la red anticipó ${metrics.perfiles_anticipados} de ${metrics.perfiles_elegibles} casos con descensos que podían identificarse antes del inicio del ánimo bajo.`;
-for (const control of [cycle,treatment,age,story]) control.addEventListener('change', () => populateProfiles(profile.value));
-profile.addEventListener('change', () => {
+for (const control of [cycle,treatment,age,story]) control.addEventListener('change', () => {stopPlayback();populateProfiles(profile.value);});
+profile.addEventListener('change', () => {stopPlayback();
   updatePeriods();
   refresh();
 });
 
-day.addEventListener('input',refresh);
+day.addEventListener('input',() => {stopPlayback();refresh();});
 compare.addEventListener('click', () => { reveal = !reveal; render(); });
-el('previous').addEventListener('click', () => { day.stepDown(); refresh(); });
-el('next').addEventListener('click', () => { day.stepUp(); refresh(); });
+el('previous').addEventListener('click', () => setDay(Number(day.value)-1));
+el('next').addEventListener('click', () => setDay(Number(day.value)+1));
 populateProfiles('P009');
+for (const trigger of document.querySelectorAll('[data-example]')) {
+  trigger.addEventListener('click', () => {
+    const kind = trigger.dataset.example;
+    const found = profiles.find(p => {
+      if (kind === 'activation') return Boolean(activation[p.id]);
+      if (kind === 'steady') return p.escenario_generado === 'estable' && !activation[p.id];
+      return p.escenario_generado.startsWith('descenso');
+    });
+    if (!found) return;
+    cycle.value = found.ciclo;
+    treatment.value = found.tratamiento;
+    age.value = '';
+    story.value = kind === 'activation' ? 'activation' : kind === 'steady' ? 'steady' : 'low';
+    day.value = kind === 'activation' ? String(Object.keys(activation[found.id])[2] || 15) : kind === 'low' ? '20' : '15';
+    populateProfiles(found.id);
+    document.getElementById('explorar').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  });
+}
+
+
+function initializeAssociations() {
+  el('total-casos').textContent = `${profiles.length} perfiles ficticios`;
+  const summary = associations?.asociaciones;
+  const history = associations?.historial_aprendizaje;
+  if (!Array.isArray(summary) || !Array.isArray(history) || !summary.length) {
+    el('assoc-empty').hidden = false;
+    return;
+  }
+  el('assoc-ui').hidden = false;
+  const choice = el('assoc-select');
+  choice.replaceChildren(...summary.map(a => new Option(a.descripcion, a.senal)));
+  const slider = el('assoc-progress');
+  let records = [];
+  const formatPercent = v => `${(v * 100).toFixed(2).replace('.', ',')} %`;
+  const escapeText = v => String(v).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  function redraw() {
+    const signal = choice.value;
+    const info = summary.find(a => a.senal === signal);
+    const index = Number(slider.value);
+    const item = records[index];
+    const intensity = item ? item.intensidad_nueva : 0.5;
+    const count = item ? index + 1 : 0;
+    el('assoc-strength').textContent = formatPercent(intensity);
+    el('assoc-count').textContent = `${count} / ${records.length}`;
+    const stroke = 2 + intensity * 13;
+    el('assoc-network').setAttribute('viewBox', '0 0 420 190');
+    el('assoc-network').innerHTML = `<line x1="108" y1="85" x2="295" y2="85" stroke="#9572c9" stroke-width="${stroke}" stroke-linecap="round" opacity=".8"/>`+
+      `<circle cx="76" cy="85" r="49" fill="#e9dcff" stroke="#8561c8" stroke-width="2"/>`+
+      `<circle cx="341" cy="85" r="51" fill="#f8dce9" stroke="#ad5b7c" stroke-width="2"/>`+
+      `<text x="76" y="80" text-anchor="middle" font-size="14" fill="#352559">Señal</text>`+
+      `<text x="76" y="99" text-anchor="middle" font-size="12" fill="#352559">observada</text>`+
+      `<text x="341" y="80" text-anchor="middle" font-size="14" fill="#6f294c">Ánimo bajo</text>`+
+      `<text x="341" y="99" text-anchor="middle" font-size="12" fill="#6f294c">sostenido</text>`+
+      `<text x="210" y="57" text-anchor="middle" font-size="14" font-weight="700" fill="#352559">${formatPercent(intensity)}</text>`;
+    el('assoc-experience').textContent = item ?
+      `Experiencia ${count} de ${records.length} · Perfil ${escapeText(item.perfil)}, día ${item.dia} · `+
+      (item.intensidad_nueva > item.intensidad_anterior ? 'Conexión fortalecida' :
+       item.intensidad_nueva < item.intensidad_anterior ? 'Conexión debilitada' : 'Sin cambio') :
+      `Sin experiencias disponibles para ${info.descripcion}.`;
+    const w = 450, h = 170, px = i => 27 + i * (w - 45) / Math.max(records.length - 1, 1);
+    const py = v => 145 - v * 120;
+    const poly = records.map((r, i) => `${px(i)},${py(r.intensidad_nueva)}`).join(' ');
+    const x = records.length ? px(index) : 27;
+    el('assoc-curve').setAttribute('viewBox', `0 0 ${w} ${h}`);
+    el('assoc-curve').innerHTML = `<line x1="27" y1="25" x2="27" y2="145" stroke="#c5b6e5"/>`+
+      `<line x1="27" y1="145" x2="432" y2="145" stroke="#c5b6e5"/>`+
+      `<line x1="27" y1="85" x2="432" y2="85" stroke="#ddd1f0" stroke-dasharray="4 4"/>`+
+      `<text x="14" y="29" text-anchor="middle" fill="#60577f" font-size="11">1</text>`+
+      `<text x="14" y="149" text-anchor="middle" fill="#60577f" font-size="11">0</text>`+
+      (records.length ? `<polyline points="${poly}" fill="none" stroke="#7651b1" stroke-width="2.5" stroke-linejoin="round"/>`+
+      `<line x1="${x}" y1="25" x2="${x}" y2="145" stroke="#af7dab" stroke-dasharray="3 3"/>`+
+      `<circle cx="${x}" cy="${py(intensity)}" r="5" fill="#a44878" stroke="white" stroke-width="2"/>` : '');
+  }
+  function selectSignal() {
+    records = history.filter(r => r.senal === choice.value);
+    slider.max = String(Math.max(records.length - 1, 0));
+    slider.value = slider.max;
+    redraw();
+  }
+  choice.addEventListener('change', selectSignal);
+  slider.addEventListener('input', redraw);
+  selectSignal();
+}
+initializeAssociations();
+
 new ResizeObserver(drawChart).observe(chart);
 </script>
 </body>
